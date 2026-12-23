@@ -35,7 +35,7 @@ If you don't have an image, you can download sample test images here:
 
 model_choice = st.selectbox(
     "Select Prediction Model",
-    ["EfficientNet (CNN)", "Llama Vision (LLM)"]
+    ["EfficientNet (CNN)", "Qwen Vision (LLM)"]
 )
 
 
@@ -152,9 +152,9 @@ if uploaded_file is not None:
         st.bar_chart(chart_data.set_index("Class"))
 
 
-    if model_choice == "Llama Vision (LLM)":
+    if model_choice == "Qwen Vision (LLM)":
 
-        st.info("Using Llama Vision model via Groq API")
+        st.info("Using Qwen Vision model via Groq API")
 
         image_bytes = uploaded_file.getvalue()
 
@@ -240,7 +240,8 @@ Do not explain.
 
         completion = client.chat.completions.create(
 
-            model="meta-llama/llama-4-scout-17b-16e-instruct",
+            model="qwen/qwen3.8-27b",
+            reasoning_effort="none",
 
             messages=[
                 {
