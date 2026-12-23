@@ -203,7 +203,7 @@ Observations:
 |------|------|------|
 | ResNet50 | ~86% | Highest accuracy but large model |
 | EfficientNet-B0 | ~85% | More efficient architecture |
-| Llama Vision (LLM) | Prompt-based | Used for reasoning-based classification |
+| Qwen Vision (LLM) | Prompt-based | Used for reasoning-based classification |
 
 Due to GitHub file size limitations, the ResNet model weights are not included in the repository.
 
